@@ -287,4 +287,4 @@ Elimina un trabajo de la worklist.
 
 ## Soporte
 
-Para asistencia técnica, contacte a nuestro equipo de soporte en soporte@dicomline.com o visite nuestro portal de ayuda en https://soporte.dicomline.com
+Para asistencia técnica, contacte a nuestro equipo de soporte en soporte@dicomline.com o visite nuestro portal de ayuda en https://app.dicomline.com
